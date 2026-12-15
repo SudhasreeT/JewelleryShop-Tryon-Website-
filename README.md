@@ -1,4 +1,4 @@
-# Dikshi Tryon: Jewellery Virtual Try-On
+# Jewellery Virtual Try-On
 
 A browser-based AR try-on for earrings, nose pins and naths, maang tikka, necklaces, rings, bangles and anklets. All tracking runs on the device with Google MediaPipe; there is no backend.
 
