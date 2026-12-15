@@ -1,0 +1,6 @@
+node_modules
+dist
+public/mediapipe
+photos/**/*
+!photos/**/.gitkeep
+!photos/README.md
